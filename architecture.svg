@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" width="1440" height="820">
+<title>Proofmark architecture and decision boundary</title>
+<defs>
+ <style>text{font-family:Helvetica,Arial,sans-serif;fill:#282922;font-size:21px} .label{font-family:monospace;font-size:16px;letter-spacing:2px;fill:#666452}.head{font-weight:700;font-size:26px}.title{font-family:Georgia,serif;font-size:58px}.box{fill:#fffefa;stroke:#d8d5c7;stroke-width:2}.arrow{stroke:#676658;fill:none;stroke-width:2.5;marker-end:url(#tip)}.line{stroke:#c5c3b4;stroke-width:2}</style>
+ <marker id="tip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#676658"/></marker>
+</defs>
+<rect width="1440" height="820" fill="#f8f7f1"/>
+<rect x="66" y="57" width="27" height="19" fill="#f6bf4b" rx="3"/>
+<text x="111" y="73" class="label">PROOFMARK   /   ARCHITECTURE</text>
+<text x="67" y="157" class="title">From raw notes to a human decision</text>
+<text x="70" y="202" fill="#656357">One browser tab. No inference service, storage database or outbound messaging.</text>
+<rect x="67" y="252" width="373" height="166" rx="16" class="box"/>
+<text x="94" y="291" class="label">01   /   SOURCE</text><text x="94" y="331" class="head">Validate input</text>
+<text x="94" y="368">Account | English quote</text><text x="94" y="397">Reject malformed batches</text>
+<path d="M440 335H527" class="arrow"/>
+<rect x="534" y="252" width="369" height="166" rx="16" class="box"/>
+<text x="561" y="291" class="label">02   /   PROVENANCE</text><text x="561" y="331" class="head">Group by account</text>
+<text x="561" y="368">Split into exact spans</text><text x="561" y="397">Deduplicate and retain line IDs</text>
+<path d="M903 335H989" class="arrow"/>
+<rect x="996" y="252" width="376" height="166" rx="16" class="box"/>
+<text x="1023" y="291" class="label">03   /   LOCAL MODEL</text><text x="1023" y="331" class="head">Classify each span</text>
+<text x="1023" y="368">Multinomial Naive Bayes</text><text x="1023" y="397">120 training phrases · 5 labels</text>
+<path d="M1183 418V484" class="arrow"/>
+<rect x="996" y="490" width="376" height="166" rx="16" class="box"/>
+<text x="1023" y="529" class="label">04   /   POLICY</text><text x="1023" y="569" class="head">Surface contradictions</text>
+<text x="1023" y="606">Check conditions and negation</text><text x="1023" y="635">Suggest a step or abstain</text>
+<path d="M996 573H911" class="arrow"/>
+<rect x="534" y="490" width="369" height="166" rx="16" fill="#ffedbf" stroke="#d7a542" stroke-width="2"/>
+<text x="561" y="529" class="label">05   /   HUMAN CHECKPOINT</text><text x="561" y="569" class="head">Founder reviews</text>
+<text x="561" y="606">Choose quote, action and reason</text><text x="561" y="635">Any edit locks the brief again</text>
+<path d="M534 573H448" class="arrow"/>
+<rect x="67" y="490" width="373" height="166" rx="16" class="box"/>
+<text x="94" y="529" class="label">06   /   LOCAL FILES</text><text x="94" y="569" class="head">Review complete</text>
+<text x="94" y="606">Markdown decision brief</text><text x="94" y="635">JSON evidence and overrides</text>
+<path d="M67 710H1372" class="line"/><text x="68" y="763">Only reviewed decisions can leave the app through a manual download.</text>
+<text x="1371" y="763" text-anchor="end" class="label">0 API CALLS   /   0 TOKENS</text>
+</svg>

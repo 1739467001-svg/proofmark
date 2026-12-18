@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Turn customer quotes into a source-backed pilot shortlist. Review every decision in your browser.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+<title>Proofmark — Pilot review</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<script defer src="engine.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="logo" href="./" aria-label="Proofmark home"><img src="mark.svg" width="36" height="36" alt="">Proofmark</a>
+  <nav id="steps" aria-label="Review steps"></nav>
+  <div class="tools"><span class="privacy"><i></i> Local only</span><button class="ghost" id="help">How it works</button></div>
+</div></header>
+<main id="main" class="wrap"></main>
+<noscript>Enable JavaScript to classify notes locally.</noscript>
+<footer class="wrap"><span>Proofmark &nbsp; / &nbsp; Customer discovery</span><button id="method" class="link">Model & limitations ↗</button><span>No accounts · No uploads · No messages sent</span></footer>
+<dialog id="guide">
+<div class="row"><span class="eyebrow">Field guide &nbsp; / &nbsp; 01</span><button id="close" aria-label="Close guide" class="ghost">Close ×</button></div>
+<h2>How it works</h2>
+<p>Paste short English customer quotes, one per line. Use an alias, a vertical bar and the exact words spoken. Leave out interviewer questions, private information and anything you lack permission to process.</p>
+<code>Orchid | We liked it, but procurement said no.</code>
+<p>Equal account names are grouped, ignoring case and extra spaces. Repeated text within an account is counted once. Each quote keeps its original line number.</p>
+<p>A local multinomial Naive Bayes model learns from 120 synthetic phrases across five classes. A rule layer looks for negation, concrete actions and conditions. Mixed signals appear alongside the evidence, and weak evidence may be labeled unclear. Click the source line for the original.</p>
+<p>One phrase can reverse the meaning. “No further action needed” can trigger a false blocker. Polite refusals, irony, dialect and multiple speakers can mislead this model. A commitment label never proves a purchase.</p>
+<p>Choose one source quote and record a reason for each decision. Nothing is sent. Notes stay in this tab until reset or reload. Exported files include customer text. Keep them private.</p>
+</dialog>
+</body></html>

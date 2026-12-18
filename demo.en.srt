@@ -1,0 +1,69 @@
+1
+00:00:00,000 --> 00:00:07,900
+A buyer asks for a pilot agreement. Three lines later, security is still
+pending. Would you count that as a yes?
+
+2
+00:00:07,950 --> 00:00:16,600
+Proofmark helps a founder review customer interviews before offering a pilot.
+Here are six synthetic notes from four accounts.
+
+3
+00:00:16,650 --> 00:00:24,000
+One click groups repeat buyers, splits the notes into quotes, and runs a small
+classifier in this tab.
+
+4
+00:00:24,050 --> 00:00:32,000
+Northline has two conflicting signals. The model flags a next step. A separate
+rule catches the word pending.
+
+5
+00:00:32,050 --> 00:00:37,750
+I can inspect the original lines and see where the automatic labels came from.
+
+6
+00:00:37,800 --> 00:00:44,900
+The brief is locked. To challenge the suggestion, I select the security quote
+and choose to hold.
+
+7
+00:00:44,950 --> 00:00:52,800
+My reason is simple. I need security sign-off before booking a meeting. Every
+override stays in the audit file.
+
+8
+00:00:52,850 --> 00:01:00,450
+Cedar Works is different. They have approved six hundred dollars for a paid
+pilot. I choose to propose a trial.
+
+9
+00:01:00,500 --> 00:01:06,900
+Fable Labs loves the dashboard, but has made no commitment. I set that account
+aside.
+
+10
+00:01:06,950 --> 00:01:13,350
+Goodwell copies orders by hand. I want to see that process before promising a
+fix.
+
+11
+00:01:13,400 --> 00:01:21,500
+All four decisions are in. One pilot, one question, two holds. I overruled the
+model once. Nothing was sent.
+
+12
+00:01:21,550 --> 00:01:31,500
+The short brief keeps my reasons and citations. The audit file also includes
+the original notes, labels and alternative suggestions.
+
+13
+00:01:31,550 --> 00:01:42,750
+For twenty accounts, we estimate that grouping, tagging and formatting could
+cut a thirty-five minute review to seventeen. This is a planning estimate, not
+a user study.
+
+14
+00:01:42,800 --> 00:01:52,900
+The model is open and trained from a hundred and twenty invented examples. No
+paid calls. Try your own notes and challenge every suggestion.
